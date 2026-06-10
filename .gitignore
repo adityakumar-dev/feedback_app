@@ -1,0 +1,97 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ── Project-specific ────────────────────────────────────────────────────────
+
+# Environment variables — contains Firebase API keys, never commit
+.env
+.env.*
+!.env.example
+
+# Firebase config files — regenerate from Firebase Console
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Android signing secrets
+android/key.properties
+android/*.jks
+android/*.keystore
+
+# Gradle caches and build output
+.gradle/
+android/.gradle/
+android/app/build/
+android/build/
+**/.gradle/
+
+# iOS build artifacts
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Podfile.lock
+
+# Dart / Flutter generated files
+*.g.dart
+*.freezed.dart
+lib/generated/
+
+# Coverage reports
+coverage/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# VS Code workspace settings (optional — comment out to include)
+.vscode/
+
+# JetBrains / Android Studio
+*.iml
+.idea/
+
+# Node (if any tooling scripts added)
+node_modules/
